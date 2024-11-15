@@ -1,0 +1,41 @@
+services:
+  # flask service
+  flaskapp:
+    container_name: flaskapp
+    image: flaskapp:1.0.0
+    build:
+      context: ./backend
+      dockerfile: flask.dockerfile
+    ports:
+      - 4000:4000
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/postgres
+    depends_on:
+      - db
+
+
+  # db service
+  db:
+    container_name: db
+    image: postgres:13
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+    ports:
+      - 5432:5432
+    volumes:
+      - pgdata:/var/lib/postgresql/data  
+
+volumes:
+  pgdata: {}        
+      
+# cmd 
+# docker compose up -d db
+# docker ps -a
+# docker exec -it db psql -U postgres
+# \l
+# \dt
+# backend / req.txt / app.py / flask.dockerfile
+
+# req - flask, psycopg2-binary, Flask-SQLAlchemy, Flask-CORS

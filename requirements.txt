@@ -1,0 +1,80 @@
+python-dotenv
+langchain-groq
+langchain
+langchain_core
+langchain_community
+crewai
+crewai_tools
+groq
+langchainhub
+langgraph
+polygon-api-client
+langchain_google_genai
+langchain-anthropic
+requests
+# langchain-astradb
+SpeechRecognition
+soundfile
+opencv-python
+# pyttsx3
+numpy
+sounddevice
+cartesia
+openai
+faiss-cpu
+streamlit
+pypdf
+ffmpeg
+gradio
+fake_useragent
+# langchain_nvidia_ai_endpoints
+langchain-huggingface
+huggingface_hub
+assemblyai
+yt-dlp
+mesop
+google-generativeai
+fastapi
+uvicorn[standard]
+sentencepiece
+torch
+transformers
+assemblyai[extras]
+spotipy
+pandas
+deepgram-sdk
+pyaudio==0.2.14
+elevenlabs
+gtts==2.5.1
+pygame==2.5.2
+scipy==1.13.1
+ffmpeg-python==0.2.0
+pandasai
+langchain_objectbox
+PyPDF2
+opencv-python
+flask
+langchain-chroma
+chromadb
+pinecone-client 
+pinecone-text 
+pinecone-notebooks
+boto3
+awscli
+pypdf
+googletrans
+requests-html
+librosa
+spaces
+xxhash
+datasets
+scrapy
+# langchain_ollama
+selenium
+beautifulsoup4
+lxml
+html5lib
+google-cloud-translate
+# livekit-agents
+# livekit-plugins-openai
+# livekit-plugins-silero
